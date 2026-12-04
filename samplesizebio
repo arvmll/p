@@ -1,0 +1,18 @@
+p <- 0.15
+q <- 1-p
+Z <- 1.96
+
+# Absolute precision
+d1 <- 0.05
+n1 <- ceiling(Z^2*p*q/d1^2)
+
+# Relative precision
+d2 <- 0.20*p
+n2 <- ceiling(Z^2*p*q/d2^2)
+
+# Non-response adjustment
+n3 <- ceiling(n1/0.90)
+
+print(n1)
+print(n2)
+print(n3)
