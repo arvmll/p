@@ -1,0 +1,15 @@
+x <- c(4.725,4.478,3.703)
+
+S <- matrix(c(
+  11.555,8.367,8.508,
+  8.367,6.697,6.264,
+  8.508,6.264,7.061
+),3,byrow=TRUE)
+
+e <- eigen(S)                       # Eigenvalues and eigenvectors
+
+e$vectors[,1]                       # First principal component coefficients
+
+e$values[1]                         # Variance of first PC
+
+e$values[1]/sum(e$values)*100       # Percentage of total variation explained
