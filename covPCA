@@ -1,0 +1,14 @@
+S <- matrix(c(
+  1,-2,0,
+  -2,5,0,
+  0,0,2
+),3,byrow=TRUE)
+
+e <- eigen(S)                     # Eigenvalues and eigenvectors
+
+e$values                          # Variances of principal components
+e$vectors                         # Principal component coefficients
+
+e$values/sum(e$values)*100        # Percentage of variance explained
+
+t(e$vectors[,1])%*%S%*%e$vectors[,2]  # Covariance between PC1 and PC2
