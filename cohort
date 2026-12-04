@@ -1,0 +1,18 @@
+a <- 18
+b <- 102
+c <- 9
+d <- 171
+
+risk1 <- a/(a+b)
+risk2 <- c/(c+d)
+
+RR <- risk1/risk2
+SE <- sqrt(1/a-1/(a+b)+1/c-1/(c+d))
+
+CI <- exp(log(RR)+c(-1,1)*1.96*SE)
+
+print(risk1)
+print(risk2)
+print(RR)
+print(SE)
+print(CI)
