@@ -1,0 +1,13 @@
+a <- 96
+b <- 109
+c <- 104
+d <- 666
+
+OR <- (a*d)/(b*c)
+SE <- sqrt(1/a + 1/b + 1/c + 1/d)
+
+CI <- exp(log(OR) + c(-1,1)*1.96*SE)
+
+print(OR)
+print(SE)
+print(CI)
