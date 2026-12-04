@@ -1,0 +1,16 @@
+ # Given data
+total <- 1200
+existing <- 144
+
+population <- 800
+new_cases <- 48
+
+# Calculate prevalence
+prevalence <- (existing / total) * 100
+
+# Calculate cumulative incidence
+incidence <- (new_cases / population) * 100
+
+# Display results
+print(prevalence)
+print(incidence)
